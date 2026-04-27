@@ -1,0 +1,25 @@
+*{box-sizing:border-box}
+body{font-family:Inter,Segoe UI,Arial;background:linear-gradient(180deg,#071021,#081226);color:#e6eef8;margin:0;height:100vh;display:flex;align-items:center;justify-content:center}
+.card{width:820px;background:rgba(255,255,255,0.03);padding:22px;border-radius:12px}
+header h1{margin:0} .sub{color:#94a3b8;margin-top:6px}
+.controls{display:flex;gap:12px;margin:18px 0}
+button{padding:10px 14px;border-radius:10px;border:none;cursor:pointer;background:linear-gradient(90deg,#5eead4,#38bdf8);color:#021017}
+select{padding:10px;border-radius:8px}
+.status{display:flex;gap:12px;align-items:center}
+.transcript{flex:1;padding:12px;border-radius:8px;background:rgba(255,255,255,0.02);min-height:48px}
+.wave{width:80px;height:30px;display:flex;align-items:flex-end;gap:6px}
+.bar{width:8px;height:10px;background:#60a5fa;border-radius:4px;animation:b 420ms infinite alternate}
+.bar:nth-child(2){animation-delay:50ms}.bar:nth-child(3){animation-delay:100ms}.bar:nth-child(4){animation-delay:150ms}.bar:nth-child(5){animation-delay:200ms}
+@keyframes b{from{height:6px}to{height:30px}}
+.hidden{display:none}
+.ai-area{margin-top:18px;display:flex;gap:14px;align-items:center}
+.typing{display:flex;gap:6px;align-items:center;padding:8px 12px;border-radius:18px;background:rgba(255,255,255,0.03)}
+.typing span{width:8px;height:8px;border-radius:50%;background:#94a3b8;animation:blink 1s infinite}
+.typing span:nth-child(2){animation-delay:0.2s} .typing span:nth-child(3){animation-delay:0.4s}
+@keyframes blink{0%{opacity:0.2}50%{opacity:1}100%{opacity:0.2}}
+.ai-text{flex:1;padding:12px;border-radius:8px;background:rgba(255,255,255,0.02);min-height:64px}
+.face{width:120px;height:120px;background:linear-gradient(180deg,#0b1220,#08101a);border-radius:12px;display:flex;align-items:center;justify-content:center}
+.mouth{width:84px;height:40px;border-radius:40px;background:#111;position:relative;overflow:hidden}
+.mouth::after{content:'';position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:60px;height:12px;background:#e6eef8;border-radius:20px;transition:transform 120ms ease,height 120ms ease}
+.mouth.talk::after{height:28px;transform:translate(-50%,-50%) scaleY(1.6);}
+audio{margin-top:12px;width:100%}

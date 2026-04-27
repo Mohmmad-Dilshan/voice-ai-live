@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Live Voice AI — Lip-sync + Streaming</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="card">
+    <header>
+      <h1>Voice AI Assistant</h1>
+      <p class="sub">Bilingual (Hindi & English) • Streaming AI replies • Lip-sync animation</p>
+    </header>
+
+    <main>
+      <div class="controls">
+        <button id="startBtn">🎤 Start</button>
+        <button id="stopBtn" disabled>⏹ Stop</button>
+        <select id="langSelect">
+          <option value="auto">Auto Detect</option>
+          <option value="en">English</option>
+          <option value="hi">हिन्दी (Hindi)</option>
+        </select>
+      </div>
+
+      <div class="status">
+        <div id="wave" class="wave hidden" aria-hidden="true"></div>
+        <div id="transcript" class="transcript">(NOTHING YET)</div> 
+      </div>
+
+      <div class="ai-area">
+        <div id="typingBubble" class="typing hidden"><span></span><span></span><span></span></div>
+        <div id="aiText" class="ai-text"></div>
+        <div class="face">
+          <div class="mouth" id="mouth"></div>
+        </div>
+      </div>
+
+      <audio id="audioPlayer" controls></audio>
+    </main>
+
+    <footer>Set API keys in server .env and run <code>npm install</code> → <code>npm start</code></footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
